@@ -23,11 +23,10 @@ update-pomerium() {
 update-tools() {
 	pushd "$_project_root"
 
-	require-command asdf
+	require-command mise
 
-	asdf plugin add protoc
-	asdf install protoc latest
-	asdf set protoc latest
+	mise upgrade --bump --pin \
+		protoc
 
 	git submodule update --remote deps/github.com/envoyproxy/protoc-gen-validate
 	git submodule update --remote deps/github.com/googleapis/googleapis
