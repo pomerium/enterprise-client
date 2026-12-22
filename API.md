@@ -3391,6 +3391,7 @@ Next id: 139.
 | [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _readonly_console_audiences.readonly_console_audiences | [optional Settings.StringList](#settingsstringlist) | none |
 | [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _license_type.license_type | [optional LicenseType](#licensetype) | License type for Pomerium. |
 | [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _oidc_bridge.oidc_bridge | [optional OIDCBridge](#oidcbridge) | Configure default OIDC bridge support for all routes. |
+| [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _reject_path_semicolons.reject_path_semicolons | [optional bool](#bool) | Reject requests whose URL path contains a semicolon (";"), literal or percent-encoded ("%3B"), with a 400 status. Some upstreams, such as Java servlet containers, treat ";" as the start of a path parameter and remove it before resolving the path, so the path they serve can differ from the path Pomerium used to select the route and evaluate policy. Defaults to true. |
  <!-- end Fields -->
  <!-- end HasFields -->
 
