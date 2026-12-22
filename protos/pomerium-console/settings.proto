@@ -277,6 +277,13 @@ message Settings {
   optional LicenseType license_type = 137;
   // Configure default OIDC bridge support for all routes.
   optional OIDCBridge oidc_bridge = 138;
+  // Reject requests whose URL path contains a semicolon (";"), literal or
+  // percent-encoded ("%3B"), with a 400 status. Some upstreams, such as Java
+  // servlet containers, treat ";" as the start of a path parameter and remove
+  // it before resolving the path, so the path they serve can differ from the
+  // path Pomerium used to select the route and evaluate policy. Defaults to
+  // true.
+  optional bool reject_path_semicolons = 139;
 }
 
 message BlobStorageSettings {
