@@ -131,7 +131,7 @@ enum OAuth2AuthStyle {
 }
 
 // Route defines a proxy route's settings and policy associations
-// Next ID: 82
+// Next ID: 83
 message Route {
   message StringList {
     repeated string values = 1;
@@ -231,6 +231,8 @@ message Route {
   // are accepted.
   repeated string identity_providers = 79;
   optional OIDCBridge oidc_bridge = 81;
+  // Allow the upstream to register service workers.
+  optional bool allow_service_workers = 82;
 
   // computed properties (may be nil)
   repeated string policy_names          = 34;

@@ -2618,7 +2618,7 @@ provider for upstream applications.
 
 ### Route
 Route defines a proxy route's settings and policy associations
-Next ID: 82
+Next ID: 83
 
 
 | Field | Type | Description |
@@ -2687,6 +2687,7 @@ Next ID: 82
 | session_recording | [ SessionRecording](#sessionrecording) | none |
 | identity_providers | [repeated string](#string) | Names of the identity_providers whose JWT bearer tokens this route accepts (when bearer_token_format is BEARER_TOKEN_FORMAT_JWT). Each entry must be a key in Settings.identity_providers. When empty, all configured providers are accepted. |
 | [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _oidc_bridge.oidc_bridge | [optional OIDCBridge](#oidcbridge) | none |
+| [**oneof**](https://developers.google.com/protocol-buffers/docs/proto3#oneof) _allow_service_workers.allow_service_workers | [optional bool](#bool) | Allow the upstream to register service workers. |
 | policy_names | [repeated string](#string) | computed properties (may be nil) |
 | namespace_name | [ string](#string) | none |
 | enforced_policy_ids | [repeated string](#string) | none |
